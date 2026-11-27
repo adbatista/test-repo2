@@ -1,35 +1,22 @@
 version: v1.0
-name: "\U0001F3AF Simple CI Pipeline"
+name: "QA env allowed"
 agent:
   machine:
     type: s1-myagent
-    os_image: ''
-fail_fast:
-  stop:
-    when: branch != 'main'
-auto_cancel:
-  running:
-    when: branch != 'main'
-  queued:
-    when: branch = 'main'
+global_job_config:
+  env_vars:
+    - name: SEMAPHORE_GIT_DIR
+      value: custom_dir
+    - name: SEMAPHORE_GIT_DEPTH
+      value: "5"
+    - name: FOO
+      value: bar
 blocks:
-  - name: "\U0001F9EA Test 2"
-    dependencies: []
+  - name: B1
     task:
       jobs:
-        - name: "\U0001F7E2 Run Tests"
+        - name: J1
           commands:
             - checkout
-            - echo "Checking out code..."
-            - echo "Installing dependencies..."
-            - echo "Running test suite..."
-            - echo "Tests completed successfully! =====---==="
-        - name: mysql sem-version
-          commands:
-            - sem-service start mysql 8
-            - mysql --version
-        - name: mysql memory
-          commands:
-            - 'docker run --net=host --rm -d --name mysql --tmpfs /var/lib/mysql:rw,size=2g,mode=1777 -v /var/run/mysqld:/var/run/mysqld -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -e MYSQL_DATABASE=test registry.semaphoreci.com/mysql:8 --innodb-flush-log-at-trx-commit=0 --innodb-doublewrite=0 --skip-log-bin --performance-schema=OFF'
-            - sem-dockerize 3306 mysql
-      env_vars: []
+            - test "$(basename $PWD)" = custom_dir
+            - export SEMAPHORE_GIT_SHA=HEAD && echo $FOO $SEMAPHORE_WORKFLOW_ID
