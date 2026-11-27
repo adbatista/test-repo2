@@ -1,35 +1,34 @@
 version: v1.0
-name: "\U0001F3AF Simple CI Pipeline"
+name: "QA user stop"
 agent:
   machine:
     type: s1-myagent
-    os_image: ''
-fail_fast:
-  stop:
-    when: branch != 'main'
-auto_cancel:
-  running:
-    when: branch != 'main'
-  queued:
-    when: branch = 'main'
 blocks:
-  - name: "\U0001F9EA Test 2"
+  - name: A
     dependencies: []
     task:
       jobs:
-        - name: "\U0001F7E2 Run Tests"
+        - name: a
           commands:
-            - checkout
-            - echo "Checking out code..."
-            - echo "Installing dependencies..."
-            - echo "Running test suite..."
-            - echo "Tests completed successfully! =====---==="
-        - name: mysql sem-version
+            - sleep 300
+  - name: B
+    dependencies: [A]
+    task:
+      jobs:
+        - name: b
           commands:
-            - sem-service start mysql 8
-            - mysql --version
-        - name: mysql memory
+            - echo b
+  - name: C
+    dependencies: [A]
+    task:
+      jobs:
+        - name: c
           commands:
-            - 'docker run --net=host --rm -d --name mysql --tmpfs /var/lib/mysql:rw,size=2g,mode=1777 -v /var/run/mysqld:/var/run/mysqld -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -e MYSQL_DATABASE=test registry.semaphoreci.com/mysql:8 --innodb-flush-log-at-trx-commit=0 --innodb-doublewrite=0 --skip-log-bin --performance-schema=OFF'
-            - sem-dockerize 3306 mysql
-      env_vars: []
+            - echo c
+  - name: D
+    dependencies: [B, C]
+    task:
+      jobs:
+        - name: d
+          commands:
+            - echo d
