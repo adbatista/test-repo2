@@ -1,5 +1,5 @@
 version: v1.0
-name: "QA single"
+name: "QA deployment target"
 agent:
   machine:
     type: s1-myagent
@@ -11,3 +11,14 @@ blocks:
         - name: only
           commands:
             - echo ok
+promotions:
+  - name: dt1
+    pipeline_file: dt1.yml
+    deployment_target: qa-161-dt
+    auto_promote:
+      when: "result = 'passed'"
+  - name: dt2
+    pipeline_file: dt2.yml
+    deployment_target: qa-161-dt2
+    auto_promote:
+      when: "result = 'passed'"

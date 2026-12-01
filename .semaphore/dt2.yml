@@ -1,0 +1,12 @@
+version: v1.0
+name: "QA dt2"
+agent:
+  machine:
+    type: s1-myagent
+blocks:
+  - name: Deploy
+    task:
+      jobs:
+        - name: deploy2
+          commands:
+            - test "$QA_DT" = other
