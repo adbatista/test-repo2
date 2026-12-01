@@ -1,5 +1,5 @@
 version: v1.0
-name: "QA single"
+name: "QA task param"
 agent:
   machine:
     type: s1-myagent
@@ -10,4 +10,5 @@ blocks:
       jobs:
         - name: only
           commands:
-            - echo ok
+            - echo "QA_PARAM=${QA_PARAM} wf=${SEMAPHORE_WORKFLOW_TRIGGERED_BY_SCHEDULE}"
+            - test "$QA_PARAM" = "$QA_EXPECT"
