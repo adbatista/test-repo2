@@ -1,13 +1,913 @@
 version: v1.0
-name: "QA single"
+name: "QA block burst"
 agent:
   machine:
     type: s1-myagent
 blocks:
-  - name: Only
+  - name: Run
     dependencies: []
     task:
       jobs:
-        - name: only
+        - name: run
           commands:
             - echo ok
+  - name: K001
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K002
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K003
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K004
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K005
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K006
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K007
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K008
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K009
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K010
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K011
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K012
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K013
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K014
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K015
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K016
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K017
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K018
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K019
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K020
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K021
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K022
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K023
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K024
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K025
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K026
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K027
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K028
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K029
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K030
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K031
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K032
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K033
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K034
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K035
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K036
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K037
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K038
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K039
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K040
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K041
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K042
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K043
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K044
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K045
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K046
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K047
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K048
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K049
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K050
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K051
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K052
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K053
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K054
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K055
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K056
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K057
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K058
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K059
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K060
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K061
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K062
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K063
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K064
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K065
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K066
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K067
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K068
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K069
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K070
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K071
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K072
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K073
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K074
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K075
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K076
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K077
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K078
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K079
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K080
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K081
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K082
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K083
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K084
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K085
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K086
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K087
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K088
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K089
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K090
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K091
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K092
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K093
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K094
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K095
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K096
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K097
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K098
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K099
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
+  - name: K100
+    dependencies: []
+    skip:
+      when: "true"
+    task:
+      jobs:
+        - name: k
+          commands:
+            - echo never
