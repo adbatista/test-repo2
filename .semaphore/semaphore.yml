@@ -1,13 +1,44 @@
 version: v1.0
-name: "QA single"
+name: "QA reserved secrets"
 agent:
   machine:
     type: s1-myagent
 blocks:
-  - name: Only
+  - name: allowed
     dependencies: []
     task:
+      secrets:
+        - name: qa-161-ok
+        - name: qa-161-t-custom
       jobs:
-        - name: only
+        - name: allowed
           commands:
-            - echo ok
+            - test -n "$SEMAPHORE_CACHE_URL"
+            - test "$SEMAPHORE_CUSTOM_THING" = v1
+  - name: reserved-git-sha
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-161-bad
+      jobs:
+        - name: reserved-git-sha
+          commands:
+            - echo "$SEMAPHORE_GIT_SHA"
+  - name: reserved-bash-env
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-161-bash
+      jobs:
+        - name: reserved-bash-env
+          commands:
+            - echo hi
+  - name: reserved-job-id
+    dependencies: []
+    task:
+      secrets:
+        - name: qa-161-legacy
+      jobs:
+        - name: reserved-job-id
+          commands:
+            - echo "$SEMAPHORE_JOB_ID"
