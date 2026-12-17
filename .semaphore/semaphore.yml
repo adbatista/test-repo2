@@ -2,7 +2,7 @@ version: v1.0
 name: "\U0001F3AF Simple CI Pipeline"
 agent:
   machine:
-    type: s1-myagent
+    type: s1-ubuntu
     os_image: ''
 fail_fast:
   stop:
