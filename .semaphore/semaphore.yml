@@ -26,10 +26,12 @@ blocks:
             - echo "Tests completed successfully! =====---==="
         - name: mysql sem-version
           commands:
+            - docker rm -f mysql 2>/dev/null || true
             - sem-service start mysql 8
             - mysql --version
         - name: mysql memory
           commands:
+            - docker rm -f mysql 2>/dev/null || true
             - 'docker run --net=host --rm -d --name mysql --tmpfs /var/lib/mysql:rw,size=2g,mode=1777 -v /var/run/mysqld:/var/run/mysqld -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -e MYSQL_DATABASE=test registry.semaphoreci.com/mysql:8 --innodb-flush-log-at-trx-commit=0 --innodb-doublewrite=0 --skip-log-bin --performance-schema=OFF'
             - sem-dockerize 3306 mysql
       env_vars: []
