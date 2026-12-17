@@ -18,6 +18,7 @@ blocks:
     task:
       jobs:
         - name: "\U0001F7E2 Run Tests"
+          parallelism: 10
           commands:
             - checkout
             - echo "Checking out code..."
